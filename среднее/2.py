@@ -1,22 +1,9 @@
-def calculator():
-        num1 = float(input("Введите первое число: "))
-        operator = input("Введите оператор (+, -, *, /): ")
-        num2 = float(input("Введите второе число: "))
-        
-        if operator == "+":
-            result = num1 + num2
-        elif operator == "-":
-            result = num1 - num2
-        elif operator == "*":
-            result = num1 * num2
-        elif operator == "/":
-            if num2 == 0:
-                return "Ошибка: деление на ноль!"
-            result = num1 / num2
-        else:
-            return "Ошибка: неверный оператор!"
-        
-        return f"Результат: {num1} {operator} {num2} = {result}"
+def sum_odd_numbers(n):
+    total = 0
+    for i in range(1, n + 1, 2):
+        total += i
+    return total
 
-# Запуск калькулятора
-print(calculator())
+N = int(input("Введите число: "))
+result = sum_odd_numbers(N)
+print(f"Сумма нечётных чисел до {N}: {result}")
